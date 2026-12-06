@@ -4,7 +4,6 @@
 Programa de consola en Python para guardar contactos en `contactos.dat` usando registros binarios de tamaño fijo. Permite agregar, listar, buscar, modificar, eliminar lógicamente y consultar estadísticas. No requiere bibliotecas externas.
 
 ## Requisitos y ejecución
-- Python 3.9 o posterior.
 - Abrir la carpeta del proyecto en Visual Studio Code.
 - Abrir **Terminal > Nueva terminal**.
 - Ejecutar `python agenda.py` (o `python3 agenda.py` según el sistema).
@@ -49,13 +48,6 @@ Los textos se codifican en UTF-8, se rellenan con `ljust(..., b'\x00')` y se rec
 - Detecta archivos cuyo tamaño no es múltiplo de 43 e IDs internos inconsistentes.
 - Los registros eliminados **no se reutilizan**: el siguiente ID siempre es el siguiente número de registro.
 
-## Ejemplo rápido
-1. Opción 1: nombre `Ana`, teléfono `4491234567`, edad `25` → ID `0`.
-2. Opción 1: nombre `Luis`, teléfono `4499876543`, edad `30` → ID `1`.
-3. Opción 3, ID `1`: muestra a Luis.
-4. Opción 4, ID `1`, nuevo teléfono `4491112233`: actualiza el teléfono.
-5. Opción 5, ID `0`: Ana queda eliminada lógicamente.
-6. Opción 6: `86 bytes`, `2 registros`, `1 activo`, `1 eliminado`.
 
 ## Relación con la rúbrica
 | Criterio | Cumplimiento |
